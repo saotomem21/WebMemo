@@ -1,0 +1,18 @@
+/log/*
+/tmp/*
+/node_modules
+/vendor/bundle
+/storage/*
+/public/assets
+.byebug_history
+.env
+.env.*
+/coverage
+.DS_Store
+
+# Rails
+/config/master.key
+/config/credentials.yml.enc
+
+# Docker
+db_data/
