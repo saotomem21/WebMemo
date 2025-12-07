@@ -1,24 +1,19 @@
-# README
+# WebMemo
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+シンプルなメモ管理アプリケーション。  
+Rails × Docker × MySQL × Redis × Devise を用いた学習用プロジェクト。
 
-Things you may want to cover:
+## 📦 使用技術
 
-* Ruby version
+- Ruby on Rails 7
+- MySQL 8
+- Redis 7
+- Devise（ユーザー認証）
+- Docker / Docker Compose
+- RSpec（基本的なモデル・リクエストテスト）
 
-* System dependencies
+## 🚀 起動方法
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+```bash
+docker compose build
+docker compose up
